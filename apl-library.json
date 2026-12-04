@@ -1,0 +1,20 @@
+{
+  "name": "prefixcommons",
+  "package": "prefixcommons",
+  "version": "1.0.0",
+  "title": "مكتبة prefixcommons — مكتبة prefixcommons للغة APL للغة APL",
+  "description": "مكتبة prefixcommons للغة APL. كلمات عربية للغة APL تلف حزمة prefixcommons.",
+  "entry": "prefixcommons_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "prefixcommons"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "prefixcommons"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-prefixcommons"
+}
